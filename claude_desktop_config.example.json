@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ai-memory": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/mcp_server/index.js"
+      ]
+    }
+  }
+}
